@@ -1,0 +1,1 @@
+This repository is made for QA Engineers who wants to start the learning process of Mobile Testing using Appium.
