@@ -15,9 +15,22 @@ A mobile automation framework should be open source, in spirit and practice as w
 Appium Design
 So how does the structure of the Appium project live out this philosophy? We meet requirement #1 by using vendor-provided automation frameworks under the hood. That way, we don't need to compile in any Appium-specific or third-party code or frameworks to your app. This means you're testing the same app you're shipping. The vendor-provided frameworks we use are:
 
+***
+
 iOS 9.3 and above: Apple's [XCUITest](https://developer.apple.com/reference/xctest)
-iOS 9.3 and lower: Apple's [UIAutomation](https://web.archive.org/web/20160904214108/https://developer.apple.com/library/ios/documentation/DeveloperTools/Reference/UIAutomationRef/)
+
+***
+
+iOS 9.3 and lower: Apple's [UIAutomation (https://web.archive.org/web/20160904214108/https://developer.apple.com/library/ios/documentation/DeveloperTools/Reference/UIAutomationRef/)
+
+
+***
+
 Android 4.3+: Google's [UiAutomator/UiAutomator2](https://developer.android.com/training/testing/ui-automator)
+
+
+***
+
 Windows: Microsoft's [WinAppDriver](http://github.com/microsoft/winappdriver)
 We meet requirement #2 by wrapping the vendor-provided frameworks in one API, the [WebDriver](http://docs.seleniumhq.org/projects/webdriver/) API. WebDriver (aka "Selenium WebDriver") specifies a client-server protocol (known as the [JSON Wire Protocol](https://w3c.github.io/webdriver/webdriver-spec.html)). Given this client-server architecture, a client written in any language can be used to send the appropriate HTTP requests to the server. There are already [clients written in every popular programming language](http://appium.io/downloads). This also means that you're free to use whatever test runner and test framework you want; the client libraries are simply HTTP clients and can be mixed into your code any way you please. In other words, Appium & WebDriver clients are not technically "test frameworks" -- they are "automation libraries". You can manage your test environment any way you like!
 
@@ -34,3 +47,5 @@ Automation is always performed in the context of a session. Clients initiate a s
 
 ## Desired Capabilities
 Desired capabilities are a set of keys and values (i.e., a map or hash) sent to the Appium server to tell the server what kind of automation session we're interested in starting up. There are also various capabilities which can modify the behavior of the server during automation. For example, we might set the platformName capability to iOS to tell Appium that we want an iOS session, rather than an Android or Windows one. Or we might set the safariAllowPopups capability to true in order to ensure that, during a Safari automation session, we're allowed to use JavaScript to open up new windows. See the [capabilities doc](https://appium.io/docs/en/writing-running-appium/caps/index.html) for the complete list of capabilities available for Appium.
+
+Extracted from: https://appium.io/docs/en/about-appium/intro/
