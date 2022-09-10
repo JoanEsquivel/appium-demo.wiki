@@ -21,7 +21,7 @@ iOS 9.3 and above: Apple's [XCUITest](https://developer.apple.com/reference/xcte
 
 ***
 
-iOS 9.3 and lower: Apple's [UIAutomation (https://web.archive.org/web/20160904214108/https://developer.apple.com/library/ios/documentation/DeveloperTools/Reference/UIAutomationRef/)
+iOS 9.3 and lower: Apple's [UIAutomation](https://web.archive.org/web/20160904214108/https://developer.apple.com/library/ios/documentation/DeveloperTools/Reference/UIAutomationRef/)
 
 
 ***
